@@ -1,0 +1,42 @@
+name: Mise à jour du profil
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Régénérer les billets et les statistiques
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_profile.py
+
+      - name: Committer si quelque chose a changé
+        run: |
+          if git diff --quiet -- README.md assets/stats-light.svg assets/stats-dark.svg; then
+            echo "Rien à faire, le profil est à jour."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/stats-light.svg assets/stats-dark.svg
+          git commit -m "chore(profil): mise à jour des billets et des statistiques"
+          git push
