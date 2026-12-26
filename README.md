@@ -87,5 +87,5 @@ Et ma carte de visite d'avant, si vous préférez les pages qui ne sont pas écr
 
 <p align="center">
   <sub>Fait main en Markdown, avec du café et zéro tracker. Aucun cookie, aucun pixel espion : si ce README vous suit à la trace, c'est que quelqu'un d'autre s'en occupe.<br>
-  Dernière mise à jour automatique : <!-- MAJ:START -->26 déc. 2026 à 21h28<!-- MAJ:END -->.</sub>
+  Dernière mise à jour automatique : <!-- MAJ:START -->26 déc. 2026 à 21h39<!-- MAJ:END -->.</sub>
 </p>
