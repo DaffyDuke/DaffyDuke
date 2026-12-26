@@ -11,14 +11,29 @@
 
 ```console
 $ whoami
-olivier "daffyduke" duquesne
+Olivier "DaffyDuke" Duquesne
 $ cat /etc/job
 Consultant SRE & DevSecOps @ Techsys — Hauts-de-France
 $ uptime
 Lille · en ligne depuis 2009 sur GitHub
 $ cat /etc/motd
-« Ça marche. Je ne sais pas pourquoi. »
+> Quand je serai grand, je voulais être artiste,
+> Aujourd'hui je suis pianiste sur un clavier QWERTY
+>
+> -- Gaël Faye
 ```
+
+Je suis autodidacte en informatique, en très large partie grâce aux communautés des utilisateurs de Logiciels Libres avec lesquelles j'ai débuté. Mon parcours scolaire me prédestinait à faire de la biochimie.
+
+Je suis certificateur CaCert.org et très impliqué dans la vie associative logiciels libres et libertés numériques.
+
+En ce moment :
+
+- SRE / DevOps / DevSecOps
+- Tableaux de bord sécurité
+- Gestion des évolutions systèmes Linux
+- Gestion de configuration
+- Mise en conformité sécurité
 
 Le jour, je fais tenir debout des infrastructures et je fais passer des changements sans réveiller personne à 3 h du matin. Le soir, je fais la même chose pour des associations, sauf que c'est bénévole et que ça finit souvent autour d'un verre. Le week-end, je pouète sur Mastodon et je teste des distributions.
 
@@ -87,5 +102,5 @@ Et ma carte de visite d'avant, si vous préférez les pages qui ne sont pas écr
 
 <p align="center">
   <sub>Fait main en Markdown, avec du café et zéro tracker. Aucun cookie, aucun pixel espion : si ce README vous suit à la trace, c'est que quelqu'un d'autre s'en occupe.<br>
-  Dernière mise à jour automatique : <!-- MAJ:START -->26 déc. 2026 à 21h39<!-- MAJ:END -->.</sub>
+  Dernière mise à jour automatique : <!-- MAJ:START -->26 déc. 2026 à 21h41<!-- MAJ:END -->.</sub>
 </p>
