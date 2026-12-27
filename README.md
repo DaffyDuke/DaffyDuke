@@ -61,11 +61,11 @@ Le jour, je fais tenir debout des infrastructures et je fais passer des changeme
 > *L'Imp'Rock Scénette* — mon coincoin personnel. Des liens, des photos, des coups de gueule. Mis à jour par un cron qui ne demande l'avis de personne.
 
 <!-- BILLETS:START -->
+- [le truc quand t'es chercheur à tsinghua, c'est que tu réalises très vite que \(…\)](https://www.coincoin.fr.eu.org/?Sans-titre-42862) — 26 déc. 2026
+- [Some places are so beautiful that people refuse to let them disappear... \(…\)](https://www.coincoin.fr.eu.org/?Sans-titre-42861) — 26 déc. 2026
 - [L'année 2026 vue par nos dessinateurs](https://www.coincoin.fr.eu.org/?L-annee-2026-vue-par-nos-dessinateurs) — 26 déc. 2026
 - [In today's Vatnik Soup, we introduce Curtis Yarvin, the American programmer \(…\)](https://www.coincoin.fr.eu.org/?In-today-s-Vatnik-Soup-we-introduce-Curtis-Yarvin-the-American-programmer) — 25 déc. 2026
 - [Prix des carburants](https://www.coincoin.fr.eu.org/?Prix-des-carburants) — 25 déc. 2026
-- [DaffyDuke starred etienne0101/storigin](https://www.coincoin.fr.eu.org/?DaffyDuke-starred-etienne0101-storigin) — 25 déc. 2026
-- [Pour Noël j'ai voulu offrir à mon père son atlas généalogique. Ces 15 \(…\)](https://www.coincoin.fr.eu.org/?Sans-titre-42856) — 24 déc. 2026
 <!-- BILLETS:END -->
 
 [→ Tout lire sur coincoin.fr.eu.org](https://www.coincoin.fr.eu.org/)
@@ -102,5 +102,5 @@ Et ma carte de visite d'avant, si vous préférez les pages qui ne sont pas écr
 
 <p align="center">
   <sub>Fait main en Markdown, avec du café et zéro tracker. Aucun cookie, aucun pixel espion : si ce README vous suit à la trace, c'est que quelqu'un d'autre s'en occupe.<br>
-  Dernière mise à jour automatique : <!-- MAJ:START -->26 déc. 2026 à 21h41<!-- MAJ:END -->.</sub>
+  Dernière mise à jour automatique : <!-- MAJ:START -->27 déc. 2026 à 12h53<!-- MAJ:END -->.</sub>
 </p>
