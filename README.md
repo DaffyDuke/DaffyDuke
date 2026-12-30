@@ -61,11 +61,11 @@ Le jour, je fais tenir debout des infrastructures et je fais passer des changeme
 > *L'Imp'Rock Scénette* — mon coincoin personnel. Des liens, des photos, des coups de gueule. Mis à jour par un cron qui ne demande l'avis de personne.
 
 <!-- BILLETS:START -->
+- [les sanctions américaines devaient bloquer la chine sur l'IA \(plaisanterie\) \(…\)](https://www.coincoin.fr.eu.org/?les-sanctions-americaines-devaient-bloquer-la-chine-sur-l-IA-plaisanterie) — 29 déc. 2026
+- [The Duck ?\! : where are you ?](https://www.coincoin.fr.eu.org/?The-Duck-where-are-you) — 29 déc. 2026
+- [En 2026, l'armée russe 🇷🇺 a pris le contrôle de 1 400km2 du territoire \(…\)](https://www.coincoin.fr.eu.org/?Sans-titre-42871) — 29 déc. 2026
+- [wooow ce que vous allez lire ici est complètement lunaire sur cette image, \(…\)](https://www.coincoin.fr.eu.org/?Sans-titre-42873) — 29 déc. 2026
 - [Beautiful Open](https://www.coincoin.fr.eu.org/?Beautiful-Open) — 29 déc. 2026
-- [Alerte. Nous ne devons en aucun cas devenir cobelligérant à Cuba. Le \(…\)](https://www.coincoin.fr.eu.org/?Sans-titre-42869) — 28 déc. 2026
-- [Impact des gaz lacrymogènes sur la santé gynécologique](https://www.coincoin.fr.eu.org/?Impact-des-gaz-lacrymogenes-sur-la-sante-gynecologique) — 27 déc. 2026
-- [In today's Vatnik Soup, we'll discuss World War II Revisionism and how \(…\)](https://www.coincoin.fr.eu.org/?Sans-titre-42863) — 27 déc. 2026
-- [They don't make animations like this anymore… Check out this piece for a \(…\)](https://www.coincoin.fr.eu.org/?Sans-titre-42866) — 26 déc. 2026
 <!-- BILLETS:END -->
 
 [→ Tout lire sur coincoin.fr.eu.org](https://www.coincoin.fr.eu.org/)
@@ -102,5 +102,5 @@ Et ma carte de visite d'avant, si vous préférez les pages qui ne sont pas écr
 
 <p align="center">
   <sub>Fait main en Markdown, avec du café et zéro tracker. Aucun cookie, aucun pixel espion : si ce README vous suit à la trace, c'est que quelqu'un d'autre s'en occupe.<br>
-  Dernière mise à jour automatique : <!-- MAJ:START -->29 déc. 2026 à 14h40<!-- MAJ:END -->.</sub>
+  Dernière mise à jour automatique : <!-- MAJ:START -->30 déc. 2026 à 13h56<!-- MAJ:END -->.</sub>
 </p>
