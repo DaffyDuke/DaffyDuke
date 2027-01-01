@@ -63,9 +63,9 @@ Le jour, je fais tenir debout des infrastructures et je fais passer des changeme
 <!-- BILLETS:START -->
 - [Bastille — Paris, le 14 juillet 1789](https://www.coincoin.fr.eu.org/?Bastille-Paris-le-14-juillet-1789) — 31 déc. 2026
 - [Aube Aurore](https://www.coincoin.fr.eu.org/?Aube-Aurore) — 31 déc. 2026
+- [“I wouldn't want to walk around thinking that I'm a burden” “Well then stay \(…\)](https://www.coincoin.fr.eu.org/?I-wouldn-t-want-to-walk-around-thinking-that-I-m-a-burden-Well-then-stay) — 31 déc. 2026
 - [les sanctions américaines devaient bloquer la chine sur l'IA \(plaisanterie\) \(…\)](https://www.coincoin.fr.eu.org/?les-sanctions-americaines-devaient-bloquer-la-chine-sur-l-IA-plaisanterie) — 29 déc. 2026
 - [The Duck ?\! : where are you ?](https://www.coincoin.fr.eu.org/?The-Duck-where-are-you) — 29 déc. 2026
-- [En 2026, l'armée russe 🇷🇺 a pris le contrôle de 1 400km2 du territoire \(…\)](https://www.coincoin.fr.eu.org/?Sans-titre-42871) — 29 déc. 2026
 <!-- BILLETS:END -->
 
 [→ Tout lire sur coincoin.fr.eu.org](https://www.coincoin.fr.eu.org/)
@@ -102,5 +102,5 @@ Et ma carte de visite d'avant, si vous préférez les pages qui ne sont pas écr
 
 <p align="center">
   <sub>Fait main en Markdown, avec du café et zéro tracker. Aucun cookie, aucun pixel espion : si ce README vous suit à la trace, c'est que quelqu'un d'autre s'en occupe.<br>
-  Dernière mise à jour automatique : <!-- MAJ:START -->31 déc. 2026 à 14h15<!-- MAJ:END -->.</sub>
+  Dernière mise à jour automatique : <!-- MAJ:START -->1 janv. 2027 à 14h46<!-- MAJ:END -->.</sub>
 </p>
